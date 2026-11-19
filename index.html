@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Startpagina — [Bedrijfsnaam]</title>
-  <meta name="description" content="[Korte omschrijving van het bedrijf en het aanbod, maximaal circa 155 tekens.]">
+  <title>Startpagina — BB&amp;S Aanvraagservice</title>
+  <meta name="description" content="Nooit meer een aanvraag gemist. Aanvragen via site, mail en telefoon op één plek, met binnen een uur een antwoord.">
   <!-- Head-checklist per pagina: absolute canonical, og:url, og:image (1200x630 in /assets/), og:locale, twitter:card, favicon.ico + apple-touch-icon per klant -->
-  <link rel="canonical" href="[https://sitedomein.nl/]">
-  <meta property="og:title" content="[Bedrijfsnaam]">
-  <meta property="og:description" content="[Korte omschrijving.]">
+  <link rel="canonical" href="[https://bbss.to/]">
+  <meta property="og:title" content="BB&amp;S Aanvraagservice">
+  <meta property="og:description" content="Nooit meer een aanvraag gemist. Aanvragen via site, mail en telefoon op één plek, met binnen een uur een antwoord.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="[https://sitedomein.nl/]">
-  <meta property="og:image" content="[https://sitedomein.nl/assets/og-image.jpg]">
+  <meta property="og:url" content="[https://bbss.to/]">
+  <meta property="og:image" content="[https://bbss.to/assets/og-image.jpg]">
   <meta property="og:locale" content="nl_NL">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -20,11 +20,11 @@
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "[Bedrijfsnaam]",
-    "description": "[Korte omschrijving, identiek aan de meta description.]",
+    "name": "BB&amp;S Solutions",
+    "description": "Nooit meer een aanvraag gemist. Aanvragen via site, mail en telefoon op één plek, met binnen een uur een antwoord.",
     "email": "[e-mailadres]",
     "telephone": "[telefoonnummer]",
-    "url": "[https://sitedomein.nl/]",
+    "url": "[https://bbss.to/]",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "[Straat en huisnummer]",
@@ -34,43 +34,22 @@
     }
   }
   </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "[Vraag 1?]",
-        "acceptedAnswer": { "@type": "Answer", "text": "[Antwoord op vraag 1.]" }
-      },
-      {
-        "@type": "Question",
-        "name": "[Vraag 2?]",
-        "acceptedAnswer": { "@type": "Answer", "text": "[Antwoord op vraag 2.]" }
-      },
-      {
-        "@type": "Question",
-        "name": "[Vraag 3?]",
-        "acceptedAnswer": { "@type": "Answer", "text": "[Antwoord op vraag 3.]" }
-      }
-    ]
-  }
-  </script>
 </head>
 <body>
 
   <a class="skip-link" href="#main">Direct naar inhoud</a>
 
+  <aside class="notice" aria-label="Mededeling">Dit is een voorbeeldpagina. Formulieren versturen nog niets.</aside>
+
   <!-- header:start -->
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="site-header__brand" href="#main">[Bedrijfsnaam]</a>
+      <a class="site-header__brand" href="#hero" aria-label="BB&amp;S Aanvraagservice, naar boven">BB&amp;S<span class="site-header__brand-name">Aanvraagservice</span></a>
       <nav class="site-nav" aria-label="Hoofdnavigatie">
-        <a class="site-nav__link" href="#diensten">Diensten</a>
-        <a class="site-nav__link" href="#over">Over</a>
-        <a class="site-nav__link" href="#faq">Veelgestelde vragen</a>
-        <a class="site-nav__link site-nav__link--cta btn btn--primary" href="#contact">Contact</a>
+        <a class="site-nav__link" href="#hoe">Hoe het werkt</a>
+        <a class="site-nav__link" href="#rekenen">Rekenen</a>
+        <a class="site-nav__link" href="#prijzen">Prijzen</a>
+        <a class="site-nav__link" href="#intake">Aanvraag doen</a>
       </nav>
     </div>
   </header>
@@ -79,131 +58,244 @@
   <main id="main">
 
     <section class="hero" id="hero" data-section="hero">
-      <div class="container">
-        <h1 class="hero__title">[Hoofdbelofte in een zinnige zin]</h1>
-        <p class="hero__subtitle">[Korte toelichting: wat doe je en voor wie. Een tot twee zinnen, statisch in de HTML.]</p>
-        <a class="btn btn--primary" href="#contact">Neem contact op</a>
+      <div class="container hero__grid">
+        <div>
+          <h1 class="hero__title">Nooit meer een aanvraag gemist.</h1>
+          <p class="hero__lead">Aanvragen via je site, je mail of je telefoon komen op één plek binnen. Jij krijgt meteen een seintje en stuurt met één tik een antwoord. Ook als je op de steiger staat.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#rekenen">Reken uit wat het oplevert</a>
+            <a class="btn btn--secondary" href="#intake">Probeer de klus-intake</a>
+          </div>
+        </div>
+        <aside class="receipt" aria-label="Voorbeeld van een klusbon">
+          <h3 class="receipt__title"><span>Klusbon</span><span>#1042</span></h3>
+          <div class="receipt__field">
+            <b class="receipt__label">Binnen via</b>
+            <i class="receipt__value">formulier op de site</i>
+          </div>
+          <div class="receipt__field">
+            <b class="receipt__label">Klus</b>
+            <i class="receipt__value">nieuwe tuin aanleggen</i>
+          </div>
+          <div class="receipt__field">
+            <b class="receipt__label">Plaats</b>
+            <i class="receipt__value">Venlo</i>
+          </div>
+          <div class="receipt__field">
+            <b class="receipt__label">Wil starten</b>
+            <i class="receipt__value">deze maand</i>
+          </div>
+          <div class="receipt__field">
+            <b class="receipt__label">Foto's</b>
+            <i class="receipt__value">2 via WhatsApp</i>
+          </div>
+          <div class="receipt__stamp">Beantwoord in 14 min</div>
+        </aside>
       </div>
     </section>
 
-    <section class="usp-bar" id="usps" data-section="usp-balk">
+    <section class="section" id="hoe" data-section="steps">
       <div class="container">
-        <ul class="usp-bar__list">
-          <li class="usp-bar__item">
-            <svg class="usp-bar__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24">
-              <path fill="currentColor" d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
-            </svg>
-            Snelle levering
+        <h2 class="section__title">Zo werkt het</h2>
+        <p>Je hoeft niets nieuws te leren. Wij koppelen wat je al gebruikt.</p>
+        <ol class="steps">
+          <li class="steps__item">
+            <strong class="steps__title">Er komt een aanvraag binnen</strong>
+            Via het formulier op je site, per mail, of als terugbelverzoek in plaats van je voicemail.
           </li>
-          <li class="usp-bar__item">
-            <svg class="usp-bar__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24">
-              <path fill="currentColor" d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
-            </svg>
-            24/7 support
+          <li class="steps__item">
+            <strong class="steps__title">Jij krijgt een seintje</strong>
+            Per mail of Telegram, binnen een paar seconden. Zonder namen of nummers erin, met een link naar de aanvraag.
           </li>
-          <li class="usp-bar__item">
-            <svg class="usp-bar__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24">
-              <path fill="currentColor" d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
-            </svg>
-            100% garantie
+          <li class="steps__item">
+            <strong class="steps__title">Eén tik en je antwoord staat klaar</strong>
+            Een vooraf ingevuld bericht aan de aanvrager, bijvoorbeeld met de vraag om twee foto's.
+          </li>
+          <li class="steps__item">
+            <strong class="steps__title">Je ziet wat het oplevert</strong>
+            Hoeveel aanvragen er binnenkwamen, hoe snel je reageerde en welke een klus werden.
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="voor-wie" data-section="audience">
+      <div class="container">
+        <h2 class="section__title">Voor wie</h2>
+        <div class="audience">
+          <article class="audience__panel">
+            <h3>Drukke vakmensen</h3>
+            <p>Hoveniers, aannemers en andere bedrijven met veel werk en weinig handen.</p>
+            <ul class="audience__list">
+              <li>Klus-intake: elke aanvraag compleet, met startdatum en plaats</li>
+              <li>Terugbeldienst: geen gemiste oproepen meer</li>
+              <li>Snelle antwoorden, ook tussen twee klussen door</li>
+            </ul>
+          </article>
+          <article class="audience__panel">
+            <h3>Kleine zaken</h3>
+            <p>Kappers en andere ondernemers die klanten uit de buurt willen trekken.</p>
+            <ul class="audience__list">
+              <li>Je website klaar voor aanvragen en reserveringen</li>
+              <li>Mail die vanzelf goed loopt</li>
+              <li>Campagnes die mensen naar je aanvraagformulier brengen</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="campagne" data-section="campaign">
+      <div class="container">
+        <h2 class="section__title">Zo werkt de campagne</h2>
+        <p>Om de één à twee dagen plaatsen we een bericht dat mensen naar je aanvraagformulier leidt. Jij levert echte foto's van je werk aan, wij doen de rest. Van elk bericht meten we hoeveel mensen het zagen, doorklikten en een aanvraag deden.</p>
+        <ul class="meter" aria-label="Voorbeeld van een meting per bericht">
+          <li class="meter__item">
+            Gezien
+            <span class="meter__bar meter__bar--full"></span>
+          </li>
+          <li class="meter__item">
+            Doorgeklikt naar je site
+            <span class="meter__bar meter__bar--click"></span>
+          </li>
+          <li class="meter__item">
+            Aanvraag gedaan
+            <span class="meter__bar meter__bar--convert"></span>
           </li>
         </ul>
+        <p class="fine">Voorbeeld van de meting, geen echte cijfers.</p>
       </div>
     </section>
 
-    <section class="section" id="diensten" data-section="services">
+    <section class="section" id="rekenen" data-section="calculator">
       <div class="container">
-        <h2 class="section__title">Diensten</h2>
-        <div class="cards cards--carousel" tabindex="0" role="region" aria-label="Diensten, horizontaal scrollbaar">
-          <article class="card">
-            <h3 class="card__title">[Dienst 1]</h3>
-            <p class="card__text">[Korte omschrijving van deze dienst, twee tot drie zinnen.]</p>
-            <p><button class="btn btn--primary" type="button" data-dialog-open="dienst-1">Meer over [Dienst 1]</button></p>
-            <dialog class="modal" id="dienst-1">
-              <h3 class="modal__title">[Dienst 1]</h3>
-              <p class="modal__text">[Verdiepende tekst over deze dienst, uitsluitend aanvulling: de kaarttekst blijft zelfstandig leesbaar, ook zonder JavaScript.]</p>
-              <button class="btn btn--primary modal__close" type="button" data-dialog-close>Sluiten</button>
-            </dialog>
-          </article>
-          <article class="card">
-            <h3 class="card__title">[Dienst 2]</h3>
-            <p class="card__text">[Korte omschrijving van deze dienst, twee tot drie zinnen.]</p>
-          </article>
-          <article class="card">
-            <h3 class="card__title">[Dienst 3]</h3>
-            <p class="card__text">[Korte omschrijving van deze dienst, twee tot drie zinnen.]</p>
-          </article>
-        </div>
-        <!-- Testversie temp-0001-hor: beide patronen uit AGENTS.md zijn hier ACTIEF
-        om ze te beoordelen, met placeholders zoals de standaard voorschrijft.
-        - De dienstenrij draait als horizontale carousel (.cards--carousel:
-        pure CSS, swipe/scroll-snap, toetsenbordfocus op de rij zelf).
-        - Voor [Dienst 1] opent een native dialog (.modal) via js/dialog.js;
-        zonder JavaScript blijft de kaarttekst zelfstandig leesbaar.
-        In de moeder-template (temp-0001) blijven beide patronen optie,
-        zoals beschreven in AGENTS.md, sectie Horizontale carrousels en
-        detail-pop-ups. -->
-      </div>
-    </section>
-
-    <section class="section section--alt" id="reviews" data-section="reviews">
-      <div class="container">
-        <h2 class="section__title">Wat klanten zeggen</h2>
-        <div class="reviews">
-          <figure class="review">
-            <blockquote class="review__quote">
-              <p>[Kernachtig citaat van de klant over het resultaat.]</p>
-            </blockquote>
-            <figcaption class="review__author">[Klantnaam], [bedrijf of plaats]</figcaption>
-          </figure>
-          <figure class="review">
-            <blockquote class="review__quote">
-              <p>[Tweede klantcitaat, maximaal twee tot drie zinnen.]</p>
-            </blockquote>
-            <figcaption class="review__author">[Klantnaam], [bedrijf of plaats]</figcaption>
-          </figure>
-          <figure class="review">
-            <blockquote class="review__quote">
-              <p>[Derde klantcitaat, of vervang dit blok door kerncijfers.]</p>
-            </blockquote>
-            <figcaption class="review__author">[Klantnaam], [bedrijf of plaats]</figcaption>
-          </figure>
+        <h2 class="section__title">Levert het je iets op?</h2>
+        <p>Vul je eigen getallen in. Kies eerst een voorbeeld en pas het daarna aan.</p>
+        <div class="calculator" data-calculator>
+          <form onsubmit="return false;">
+            <div class="calculator__presets" role="group" aria-label="Voorbeeld kiezen">
+              <button class="calculator__preset" type="button" aria-pressed="true" data-applications="20" data-conversion="10" data-job-value="1800" data-costs="60">Hovenier</button>
+              <button class="calculator__preset" type="button" aria-pressed="false" data-applications="10" data-conversion="10" data-job-value="5000" data-costs="75">Aannemer</button>
+              <button class="calculator__preset" type="button" aria-pressed="false" data-applications="100" data-conversion="5" data-job-value="40" data-costs="50">Kapper</button>
+            </div>
+            <label class="form__label" for="calc-applications">Aanvragen per maand</label>
+            <input class="form__input" id="calc-applications" data-calc="applications" type="number" min="0" value="20">
+            <label class="form__label" for="calc-conversion">Deel dat klant wordt (%)</label>
+            <input class="form__input" id="calc-conversion" data-calc="conversion" type="number" min="0" max="100" step="0.5" value="10">
+            <label class="form__label" for="calc-job-value">Waarde van één klus (€)</label>
+            <input class="form__input" id="calc-job-value" data-calc="jobValue" type="number" min="0" value="1800">
+            <label class="form__label" for="calc-costs">Extra kosten per klus, zoals materiaal en uren (%)</label>
+            <input class="form__input" id="calc-costs" data-calc="costs" type="number" min="0" max="100" value="60">
+            <label class="form__label" for="calc-plan">Plan</label>
+            <select class="form__select" id="calc-plan" data-calc="plan">
+              <option value="17.5">Middenplan, €17,50 per maand</option>
+              <option value="47.5" selected>Volle plan, €47,50 per maand</option>
+            </select>
+            <label class="form__label" for="calc-ai">AI-abonnement per maand (€)</label>
+            <input class="form__input" id="calc-ai" data-calc="ai" type="number" min="0" value="0">
+          </form>
+          <div class="calculator__output" aria-live="polite">
+            <small>Wat er per maand overblijft na extra kosten en BB&amp;S</small>
+            <div class="calculator__total" data-out="total">€ 1.393</div>
+            <p data-out="jobs">Gemiddeld 2 klussen per maand, met € 720 over per klus.</p>
+            <p data-out="breakeven">Vanaf 1 aanvragen per maand speel je quitte. Daaronder levert het je niets op.</p>
+            <p class="fine">Dit is een rekenvoorbeeld, geen belofte. Wij verbeteren je opvolging. Extra omzet garanderen we niet.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="over" data-section="about">
+    <section class="section" id="prijzen" data-section="pricing">
       <div class="container">
-        <h2 class="section__title">Over [Bedrijfsnaam]</h2>
-        <p>[Kerninhoud staat altijd statisch in de HTML, ook zonder JavaScript. Vervang deze alinea door het echte verhaal.]</p>
-      </div>
-    </section>
-
-    <section class="section section--alt" id="faq" data-section="faq">
-      <div class="container">
-        <h2 class="section__title">Veelgestelde vragen</h2>
-        <div class="faq">
-          <details class="faq__item">
-            <summary>[Vraag 1?]</summary>
-            <p class="faq__answer">[Antwoord op vraag 1.]</p>
-          </details>
-          <details class="faq__item">
-            <summary>[Vraag 2?]</summary>
-            <p class="faq__answer">[Antwoord op vraag 2.]</p>
-          </details>
-          <details class="faq__item">
-            <summary>[Vraag 3?]</summary>
-            <p class="faq__answer">[Antwoord op vraag 3.]</p>
-          </details>
+        <h2 class="section__title">Prijzen</h2>
+        <div class="rates">
+          <div class="rate">
+            <span>Proefperiode, de eerste 3 maanden</span>
+            <span class="rate__dots"></span>
+            <b class="rate__price">€7,50 per maand</b>
+          </div>
+          <div class="rate">
+            <span>Middenplan</span>
+            <span class="rate__dots"></span>
+            <b class="rate__price">€17,50 per maand</b>
+          </div>
+          <div class="rate">
+            <span>Volle plan</span>
+            <span class="rate__dots"></span>
+            <b class="rate__price">€47,50 per maand</b>
+          </div>
+          <div class="rate">
+            <span>Campagne voor een klein bedrijf</span>
+            <span class="rate__dots"></span>
+            <b class="rate__price">€37,50 of €47,50</b>
+          </div>
+          <div class="rate">
+            <span>Campagne voor een groter mkb-bedrijf</span>
+            <span class="rate__dots"></span>
+            <b class="rate__price">€57,50 tot €77,50</b>
+          </div>
         </div>
+        <p class="fine">Prijzen exclusief btw en exclusief AI-abonnement. Campagnes betaal je eenmalig, ze lopen 30 tot 90 dagen. Na de proef kies je zelf: stoppen, middenplan of volle plan. Kies je niets, dan stopt de dienst. Maandelijks opzegbaar. Stop je, dan krijg je al je gegevens als export en wissen we ze binnen 30 dagen.</p>
       </div>
     </section>
 
-    <section class="section section--accent" id="contact" data-section="contact">
+    <section class="section" id="intake" data-section="form">
       <div class="container">
-        <h2 class="section__title">Contact</h2>
-        <p>[Telefoonnummer, e-mailadres of werkgebied. Werkt zonder JavaScript.]</p>
-        <a class="btn btn--primary" href="mailto:[e-mailadres]">Stuur een e-mail</a>
+        <h2 class="section__title">Probeer de klus-intake</h2>
+        <p>Zo ziet een aanvraag eruit voor jouw klanten. Vul hem in en zie welk seintje de ondernemer krijgt.</p>
+        <form class="form" action="[n8n-webhook-endpoint]" method="post" data-intake-demo>
+          <div class="form__field">
+            <label class="form__label" for="intake-naam">Je naam</label>
+            <input class="form__input" id="intake-naam" name="naam" autocomplete="name" required>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="intake-contact">E-mail of telefoonnummer</label>
+            <input class="form__input" id="intake-contact" name="contact" autocomplete="email" required>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="intake-soort">Wat voor bedrijf heb je?</label>
+            <select class="form__select" id="intake-soort" name="soort">
+              <option>Hovenier</option>
+              <option>Aannemer of klusbedrijf</option>
+              <option>Kapper of salon</option>
+              <option>Ander bedrijf</option>
+            </select>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="intake-hulp">Waar wil je hulp bij?</label>
+            <select class="form__select" id="intake-hulp" name="hulp">
+              <option>Aanvragen opvangen en snel beantwoorden</option>
+              <option>Terugbeldienst in plaats van voicemail</option>
+              <option>Een campagne</option>
+              <option>Website klaar voor aanvragen</option>
+            </select>
+          </div>
+          <span class="form__label" id="start-label">Wanneer wil je starten?</span>
+          <div class="form__radios" role="radiogroup" aria-labelledby="start-label">
+            <label><input type="radio" name="start" value="nu" checked> Nu</label>
+            <label><input type="radio" name="start" value="later deze maand"> Later deze maand</label>
+            <label><input type="radio" name="start" value="later"> Later</label>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="intake-bericht">Je vraag <small>(niet verplicht, deel geen medische gegevens)</small></label>
+            <textarea class="form__textarea" id="intake-bericht" name="bericht" rows="3"></textarea>
+          </div>
+          <label class="form__honeypot" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
+          <label class="form__check"><input type="checkbox" name="terugbellen"> Bel me liever terug</label>
+          <p class="form__error" role="alert"></p>
+          <button class="btn btn--primary" type="submit">Aanvraag versturen</button>
+          <div class="form__result" id="form-result" hidden>
+            <div class="notification">
+              <small class="notification__label">Seintje aan de ondernemer</small>
+              <p class="notification__text"><strong class="notification__title">Nieuwe aanvraag</strong><br><span class="notification__detail"></span></p>
+              <div class="notification__chips" aria-hidden="true">
+                <span class="notification__chip">Antwoord sturen</span>
+                <span class="notification__chip">Later</span>
+              </div>
+            </div>
+            <p class="fine">Dit is een voorbeeld, er is niets verstuurd. In het echte systeem staan naam en nummer niet in het seintje, maar achter de link.</p>
+          </div>
+        </form>
       </div>
     </section>
 
@@ -211,14 +303,15 @@
 
   <!-- footer:start -->
   <footer class="site-footer">
-    <div class="container site-footer__inner">
-      <p class="site-footer__text">[Jaar] [Bedrijfsnaam] · [vestigingsadres]</p>
-      <p class="site-footer__text">KvK [kvk-nummer] · [btw-id] · <a href="mailto:[e-mailadres]">[e-mailadres]</a> · <a href="[privacy-url]">Privacy</a></p>
+    <div class="container">
+      <p class="site-footer__text">BB&amp;S Solutions, bbss.to. Voorbeeldpagina van de BB&amp;S Aanvraagservice. Bedrijfsgegevens volgen op de definitieve site.</p>
+      <p class="site-footer__text">[Jaar] BB&amp;S Solutions · [vestigingsadres] · KvK [kvk-nummer] · [btw-id] · <a href="mailto:[e-mailadres]">[e-mailadres]</a> · <a href="[privacy-url]">Privacy</a></p>
     </div>
   </footer>
   <!-- footer:end -->
 
-  <script src="js/dialog.js" defer></script>
+  <script src="js/calculator.js" defer></script>
+  <script src="js/intake-demo.js" defer></script>
 
 </body>
 </html>
