@@ -10,9 +10,9 @@ Dit bestand is de bron van waarheid voor alle AI-tools die aan deze repo werken 
 
 ## Structuurconventies
 
-- Elke sectie krijgt een anker-id, ook de hero (id="hero"), én een data-section-attribuut met het sectielabel. Vaste labels: hero, services, reviews, about, faq, contact, page-header, text, team, pricing, gallery, cta, posts, form, map. Nieuwe labels komen eerst hier.
+- Elke sectie krijgt een anker-id, ook de hero (id="hero"), én een data-section-attribuut met het sectielabel. Vaste labels: hero, services, reviews, about, faq, contact, page-header, text, team, pricing, gallery, cta, posts, form, map, plus voor deze site: steps, audience, campaign, calculator. Nieuwe labels komen eerst hier.
 - Heading-regels: precies één h1 per pagina, in de hero (one-pager) of in .page-header (subpagina's). Niveaus volgen de structuur (sectietitel h2, kaarttitel h3), de grootte komt uit de class; niveaus nooit overslaan.
-- Elke klikbare actie krijgt expliciete knop-classes (btn btn--primary), ook de navigatie-CTA. Tekstkleur via de on-tokens.
+- Elke klikbare actie krijgt expliciete knop-classes (btn btn--primary of btn btn--secondary), ook de navigatie-CTA. Tekstkleur via de on-tokens.
 - Optioneel reviews-blok tussen diensten en over: klantquotes als figure/blockquote met figcaption.
 - Responsive: pas op smalle schermen voor secties alleen --space-section aan; de bestaande navigatiecompacting op 30em blijft behouden; de navigatie-CTA blijft op mobiel altijd zichtbaar; geen horizontale scrollbalk op paginiveau, ook niet op 360px; intern scrollen binnen een .cards--carousel-rij (zie "Horizontale carrousels en detail-pop-ups") is de uitzondering op deze regel.
 - Standaard sectieprofiel (one-pager): hero, services, about, faq, contact. Reviews is optioneel en valt als eerste weg bij een limiet van vijf secties; secties worden expliciet meergegeven, niet afgeleid.
@@ -58,6 +58,11 @@ Moderne sites lezen als visuele apps: rustige pagina's, horizontaal swipebare ka
 - Statistieken uitsluitend cookieloos, dan is geen cookiebalk nodig. Is een toestemmingsbalk onvermijdelijk, dan een eigen lichte balk met een even zichtbare weigeren-knop.
 - Mededelingsbalk (bijv. vakantiesluiting): een statische aside met class notice en aria-label="Mededeling" boven de header. De tekst staat altijd in de HTML; wegklikken mag als JS-extra.
 
+## Eigen scripts in deze site
+
+- **js/calculator.js** is de extra laag van de calculator-sectie (data-section="calculator"): de uitkomst voor de uitgangswaarden staat statisch in de HTML, het script herberekent bij invoer (presets via aria-pressed, getallen, plan en AI-kosten). Zonder JavaScript blijft de sectie leesbaar met de uitgangsstaat.
+- **js/intake-demo.js** vangt de submit van de klus-intake af voor de demo: het valideert naam en contact, vult het voorbeeld-seintje (#form-result) en zet de verzendstatus op de knop. Zonder JavaScript verstuurt het formulier naar het endpoint in het action-attribuut ([n8n-webhook-placeholder]); de honeypot werkt in beide gevallen. Op de definitieve site vervalt de demo-afhandeling en verstuurt het formulier echt.
+
 ## Navigatie bij veel items
 
 - Vanaf 5 items in de navigatie (inclusief CTA) krijgt mobiel een vast menupatroon dat ook zonder JS werkt; de CTA blijft erbuiten en altijd zichtbaar. Daaronder volstaat compactere links (het demo-menu met 4 items valt dus nog onder de drempel).
@@ -101,10 +106,6 @@ Moderne sites lezen als visuele apps: rustige pagina's, horizontaal swipebare ka
 - Standaard de system-ui-stack uit --font-family. Wil de klant een eigen font, dan zelf hosten als woff2 in /assets/fonts/ met font-display: swap, maximaal twee families, gekoppeld via --font-family. Geen Google Fonts of andere CDN-afhankelijkheid.
 - Iconen als inline SVG met aria-hidden="true"; nooit icon-fonts.
 
-## Pages CMS bij meerdere pagina's
-
-- Per bewerkbare pagina een eigen entry in .pages.yml, met tekst en beelden als structured fields. Zonder fields opent Pages CMS de volledige HTML in de raw-file editor (incl. head, header en footer); activeer een entry dus pas nadat de fields zijn gemodelleerd. De klant bewerkt alleen die fields.
-
 ## Aanvullende regels
 
 - Kerninhoud staat altijd statisch in de HTML; de pagina moet zonder JavaScript volledig leesbaar zijn.
@@ -116,7 +117,7 @@ Moderne sites lezen als visuele apps: rustige pagina's, horizontaal swipebare ka
 
 ## Go-live-checklist
 
-1. Geen [ of "voorbeeld" meer in de bestanden.
+1. Geen [ of "voorbeeld" meer in de bestanden (de huidige notice-balk "Voorbeeldpagina" en de voorbeeld-klusbon zijn demo-onderdelen en verdwijnen bij go-live).
 2. JSON-LD gevalideerd.
 3. sitemap.xml, robots.txt en llm.txt bijgewerkt.
 4. Redirects van de oude site getest.
