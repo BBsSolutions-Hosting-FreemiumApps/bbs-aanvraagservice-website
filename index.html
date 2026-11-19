@@ -172,7 +172,7 @@
         <h2 class="section__title">Levert het je iets op?</h2>
         <p>Vul je eigen getallen in. Kies eerst een voorbeeld en pas het daarna aan.</p>
         <div class="calculator" data-calculator>
-          <form onsubmit="return false;">
+          <div class="calculator__panel">
             <div class="calculator__presets" role="group" aria-label="Voorbeeld kiezen">
               <button class="calculator__preset" type="button" aria-pressed="true" data-applications="20" data-conversion="10" data-job-value="1800" data-costs="60">Hovenier</button>
               <button class="calculator__preset" type="button" aria-pressed="false" data-applications="10" data-conversion="10" data-job-value="5000" data-costs="75">Aannemer</button>
@@ -193,7 +193,7 @@
             </select>
             <label class="form__label" for="calc-ai">AI-abonnement per maand (€)</label>
             <input class="form__input" id="calc-ai" data-calc="ai" type="number" min="0" value="0">
-          </form>
+          </div>
           <div class="calculator__output" aria-live="polite">
             <small>Wat er per maand overblijft na extra kosten en BB&amp;S</small>
             <div class="calculator__total" data-out="total">€ 1.393</div>
