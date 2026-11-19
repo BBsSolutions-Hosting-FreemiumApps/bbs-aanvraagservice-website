@@ -1,0 +1,5 @@
+Lees en volg bij elke taak strikt de instructies in `AGENTS.md`.
+- Gebruik uitsluitend semantische HTML5 en één centraal `css/style.css` met `:root` design tokens en BEM-classes.
+- Geen Tailwind, geen React, geen inline styles.
+- Als je input uit Figma (via MCP) of code uit een externe tool krijgt, vertaal dit eerst naar deze standaard.
+- Voer eerst een korte audit uit voordat je bestanden overschrijft.
