@@ -6,6 +6,9 @@ Nieuwe site of klant: klik **Use this template** bovenaan en noem de repo naar d
 
 ## Snelstart
 
+![Preview](preview.png)
+
+
 1. Use this template, repo naar de klant of site vernoemen.
 2. Bestaande site? Inventariseer vóór de domeinkoppeling de oude URLs en zet 301-redirects in _redirects (Cloudflare Pages) of .htaccess (eigen server).
 3. Koppel de repo aan Cloudflare Pages via de GitHub Git-integratie: main is productie, elke branch of PR krijgt een eigen preview-URL. Het meegeleverde _headers-bestand voorkomt dat de *.pages.dev-host naast het klantdomein geïndexeerd wordt.
